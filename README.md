@@ -5,7 +5,7 @@
  
 ## 💫 Sobre Mim
 
-- ⭐ 20 anos
+- ⭐ 21 anos
 - 🌍 São Paulo - SP
 - 💡 Apaixonada por tecnologia! Sempre explorando e aprendendo.
 - 🎬 "Trabalhe duro para ser o seu melhor, mas lembre-se: aquilo que somos importa muito mais do que aquilo que fazemos." <i> – Harry Potter </i>
